@@ -1,0 +1,8 @@
+.DS_Store
+.next/
+node_modules/
+*.tsbuildinfo
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
